@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<link href="https://fonts.googleapis.com/css?family=Lato:700,500,300&display=swap" rel="stylesheet">
+	<link href="assets/css/popup.css" rel="stylesheet">
+	<title>PassGem</title>
+</head>
+<body id="container">
+	<img src="assets/images/passgem-icon-64.png" width="64px" height="64px">
+	<h1>PassGem</h1>
+	<div id="content">
+		<div id="main" class="full-column main">
+			<p>Click the button below to generate a new password.</p>
+			<div class="input-area">
+				<input id="thePassword" type="text">
+				<a id="copyPassword" href="#">
+					<i class="icon"></i>
+				</a>
+			</div>
+			<p id="confirmation-text" class="confirmation invisible">Your password was copied successfully.</p>
+			<button id="generatePassword">Generate Password</button>
+			<div class="more-options">
+				<p>
+					<a id="about-toggler" href="#">About</a>
+					<a id="more-options-toggler" href="#">Options</a>
+				</p>
+				<div id="opt" class="hidden">
+					<form>
+						<div class="input-row">
+							<label>Number of Characters</label>
+							<input id="opt_max_length" value="8" type="number">
+						</div>
+						<div class="input-row">
+							<label>Letters</label>
+							<input id="opt_enable_letter" type="checkbox" checked="checked">
+						</div>
+						<div class="input-row">
+							<label>Numbers</label>
+							<input id="opt_enable_numbers" type="checkbox" checked="checked">
+						</div>
+						<div class="input-row">
+							<label>Special Characters</label>
+							<input id="opt_enable_esp_chars" type="checkbox" checked="checked">
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+		<div id="about" class="full-column">
+			<div class="header">
+				<h2>Ricardo Carvalho</h2>
+				<h3>A.K.A Rick Manu</h3>
+			</div>
+			<div class="about-content">
+				<p>Ricardo is a web developer passionate about technology. After experiencing troubles due to weak passwords, he decided to create an extension that helps in creating passwords that provide greater security.</p>
+				<p class="my-github"><a href="https://github.com/Darciro/" target="_blank">My Github</a></p>
+			</div>
+			<a id="back-to-main" href="#">Back</a>
+		</div>
+	</div>
+
+	<script src="assets/js/popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+body {
+	width: 250px;
+	padding: 2rem;
+	background-color: #f5faff;
+	text-align: center;
+	font-family: 'Lato', Arial, sans-serif;
+	margin: 0;
+}
+
+h1 {
+	font-size: 1rem;
+	color: #7f7f7f;
+	margin-top: 0;
+}
+
+a,
+a:hover,
+a:focus,
+a:visited {
+	color: #43a1dd;
+}
+
+.full-column{
+	float: left;
+	width: 210px;
+	margin: 0 0 0 20px;
+	display: none;
+}
+
+.full-column.main{
+	margin: 0;
+	display: block;
+}
+
+#container{
+	width: 210px;
+	overflow: hidden;
+}
+
+#content{
+	width: 480px;
+	overflow: auto;
+	zoom: 1;
+}
+
+#content.toggle-page .full-column.main {
+     margin-left: -220px; 
+     display: none;
+}
+
+#content.toggle-page .full-column{
+	margin: 0;
+	display: block;
+}
+
+.input-area{
+	position: relative;
+}
+
+.input-area .icon{
+	position: absolute;
+	top: 50%;
+	right: 0.75rem;
+	width: 24px;
+	height: 24px;
+	transform: translateY(-50%);
+	background: url("../images/copy.png") center no-repeat;
+	cursor: pointer;
+	transition: opacity 0.2s ease;
+}
+
+#thePassword{
+	--text-opacity: 1;
+	box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .05);
+	padding: .75rem 2.5rem .75rem 1rem;
+	font-weight: 500;
+	border-radius: .5rem;
+	box-sizing: border-box;
+    border-width: 0;
+    border-style: solid;
+    border-color: #e2e8f0;
+	width: 100%;
+}
+
+#generatePassword {
+	color: #fff;
+	height: 48px;
+	background: linear-gradient(135deg, #1c2b80 0%, #3f88e6 100%);
+	box-shadow: 0 4px 12px rgba(98, 0, 238, 0.3);
+	transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+	border: none;
+	border-radius: 0.5rem;
+	cursor: pointer;
+	width: 100%;
+	font-weight: 600;
+	font-size: 0.875rem;
+	margin-top: 1rem;
+}
+
+#generatePassword:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(98, 0, 238, 0.4);
+	background: linear-gradient(135deg, #3f88e6 0%, #7ef1fd 100%);
+}
+
+#generatePassword:active {
+	transform: translateY(0);
+	box-shadow: 0 2px 8px rgba(98, 0, 238, 0.3);
+}
+
+#generatePassword:focus {
+	outline: none;
+	box-shadow: 0 4px 12px rgba(98, 0, 238, 0.3);
+}
+
+p.confirmation{
+	margin: .25rem 0;
+	font-style: italic;
+	text-align: center;
+	color: #1c2b80;
+	-webkit-transition: opacity 0.25s;
+	-moz-transition: opacity 0.25s;
+	-o-transition: opacity 0.25s;
+	transition: opacity 0.25s;
+}
+
+p.confirmation.invisible{
+	opacity: 0;
+}
+
+.more-options p{
+	text-align: right;
+}
+
+.input-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 5px;
+}
+
+.input-row label {
+	flex: 1 1 0%;
+	text-align: left;
+	margin-right: 10px;
+	min-width: 0;
+}
+
+.input-row input[type="number"]{
+	--text-opacity: 1;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .05);
+    padding: .15rem .1rem;
+    font-weight: 500;
+    border-radius: .1rem;
+    box-sizing: border-box;
+    border-width: 0;
+    border-style: solid;
+    border-color: #e2e8f0;
+}
+
+/* Toggle Switch Styles */
+.input-row input[type="checkbox"] {
+	flex: 0 0 auto;
+	margin-left: auto;
+	width: 44px;
+	height: 22px;
+	appearance: none;
+	background-color: #ccc;
+	border-radius: 11px;
+	position: relative;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+.input-row input[type="checkbox"]:checked {
+	background-color: #6200ee;
+}
+
+.input-row input[type="checkbox"]::before {
+	content: '';
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 18px;
+	height: 18px;
+	background-color: white;
+	border-radius: 50%;
+	transition: transform 0.3s ease;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.input-row input[type="checkbox"]:checked::before {
+	transform: translateX(22px);
+}
+
+.input-row input[type="number"],
+.input-row select {
+	flex: 0 0 auto;
+	text-align: right;
+	margin-left: auto;
+	width: auto;
+	min-width: 0;
+	max-width: 50px;
+}
+
+#opt{
+	height: auto;
+	margin-top: 20px;
+}
+
+#opt.hidden{
+	height: 0;
+	overflow: hidden;
+}
+
+#about-toggler{
+	float: left;
+}
+
+#about img{
+	border-radius: 50%;
+	float: left;
+}
+
+#about .header {
+	overflow: auto;
+	zoom: 1;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+	padding-bottom: 5px;
+	background-color: #fff;
+	border-radius: .25rem;
+	padding: .75rem .5rem;
+}
+
+#about .header h2,
+#about .header h3{
+	margin: 0;
+	color: #333;
+	float: left;
+	margin-left: 10px;
+	border: none;
+	font-size: 1rem;
+}
+
+#about .header h3{
+	font-size: .75rem;
+}
+
+.about-content{
+	overflow: auto;
+	zoom: 1;
+	clear: both;
+	width: 100%;
+	margin-bottom: 20px;
+	text-align: justify;
+}
+
+#back-to-main{
+	float: left;
+	display: block;
+	line-height: 27px;
+}
+
+.my-github {
+	margin: 0;
+	text-align: right;
+}
