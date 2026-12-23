@@ -32,27 +32,19 @@ PassGem is provided by Ricardo Carvalho, located in Lisbon, Portugal. For any qu
 
 ## 4. Third-Party Services
 
-### 4.1 Google Fonts (Optional)
-
-The Extension may load the Lato font family from Google Fonts (fonts.googleapis.com) for consistent typography. This is the only external service the Extension may contact, and it only loads font files, not executable code.
-
-• Google Fonts may set cookies or collect minimal data as described in [Google's Privacy Policy](https://policies.google.com/privacy).
-
-• Font loading is non-essential and the Extension will function with system fonts if Google Fonts is unavailable.
+PassGem does not connect to any third-party services, APIs, analytics platforms, or external font providers. All assets, wordlists, and generation logic are bundled locally inside the extension.
 
 ## 5. Data Security
 
-• **Local Processing**: All password generation occurs locally on your device using cryptographically secure random number generation.
+• **Local Processing**: All passwords, passphrases, and PINs are generated locally on your device using the Web Crypto API (`crypto.getRandomValues()`) with uniform random distribution.
 
-• **No Data Transmission**: The Extension does not transmit any data over the internet except for optional font loading.
+• **No Data Transmission**: The Extension makes zero network requests and never transmits any data over the internet.
 
-• **Clipboard Security**: Generated passwords are temporarily placed in your system clipboard and should be cleared after use for security.
+• **Clipboard Security**: Generated values are only copied to your clipboard when you click copy or "Generate & Copy". They are never saved, logged, or stored in history.
 
 ## 6. Browser Permissions
 
-The Extension requests minimal permissions:
-
-• **activeTab**: Only used to interact with the current browser tab when copying passwords to clipboard. We do not access or read any website content.
+The Extension requests **no browser permissions** (`"permissions": []`). It cannot read your browsing history, access website content, or communicate with external servers.
 
 ## 7. Your Rights
 

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "PassGem",
+    "description": "Nome da extensão exibido no Chrome e na Chrome Web Store."
+  },
+  "extDescription": {
+    "message": "Gerador offline e privado de senhas, frases-senha e PINs criptograficamente seguros.",
+    "description": "Resumo curto exibido no Chrome e na Chrome Web Store (máximo de 132 caracteres)."
+  },
+  "commandOpenDescription": {
+    "message": "Abrir o PassGem",
+    "description": "Descrição do atalho de teclado para abrir o popup."
+  }
+}

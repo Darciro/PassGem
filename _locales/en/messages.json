@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "PassGem",
+    "description": "Extension name displayed in Chrome and the Chrome Web Store."
+  },
+  "extDescription": {
+    "message": "Private, offline generator for cryptographically secure passwords, passphrases, and PINs.",
+    "description": "Short summary displayed in Chrome and the Chrome Web Store (max 132 characters)."
+  },
+  "commandOpenDescription": {
+    "message": "Open PassGem",
+    "description": "Description for the keyboard shortcut command to open the popup."
+  }
+}
